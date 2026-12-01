@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.4 - 2026-12-01
+
+See prereleases below.
+
 ## v2.1.4-preview.1 - 2026-12-01
 
 ### Internal
