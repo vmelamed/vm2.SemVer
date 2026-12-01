@@ -55,8 +55,8 @@ DevOps changes only.
 
 ### Internal
 
-- promote to stable v2.1.2 [skip ci]
-- update changelog for v2.1.2 [skip ci]
+- promote to stable v2.1.2
+- update changelog for v2.1.2
 - update NuGet package versions in Directory.Packages.props
 
 ## v2.1.2 - 2026-10-05
@@ -86,12 +86,12 @@ See prereleases below.
 
 ### Internal
 
-- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md` [skip ci]
-- update changelog for v2.1.1 [skip ci]
-- update Copilot instructions header to reflect correct package name [skip ci]
-- enhance conventions for instance and extension methods [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
-- enhance conventions with guidelines for exception handling and equality-contract tests [skip ci]
+- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md`
+- update changelog for v2.1.1
+- update Copilot instructions header to reflect correct package name
+- enhance conventions for instance and extension methods
+- update conventions to include interface honesty and AI co-authorship guidelines
+- enhance conventions with guidelines for exception handling and equality-contract tests
 - update package dependencies and lock files
 
 ## v2.1.1 - 2026-07-01
@@ -102,7 +102,7 @@ See prereleases below.
 
 ### Fixed
 
-- update conventions for async handling and error management [skip ci]
+- update conventions for async handling and error management
 
 ### Internal
 
@@ -123,15 +123,15 @@ See prereleases below.
 
 ### Internal
 
-- sync, no code changes [skip ci]
+- sync, no code changes
 - Bump the minor-and-patch group with 1 update
 
 ## v2.1.1-preview.1 - 2026-06-11
 
 ### Internal
 
-- promote to stable v2.1.0 [skip ci]
-- update changelog for v2.1.0 [skip ci]
+- promote to stable v2.1.0
+- update changelog for v2.1.0
 - update cache-pattern description for clarity
 
 ## v2.1.0 - 2026-06-11
@@ -142,18 +142,18 @@ See prereleases below.
 
 ### Internal
 
-- changed comments and UI for clarity [skip ci]
+- changed comments and UI for clarity
 
 ## v2.1.0-preview.1 - 2026-06-10
 
 ### Added
 
-- add max generation collection thresholds to CI environment variables [skip ci]
+- add max generation collection thresholds to CI environment variables
 
 ### Internal
 
-- promote to stable v2.0.2 [skip ci]
-- update changelog for v2.0.2 [skip ci]
+- promote to stable v2.0.2
+- update changelog for v2.0.2
 - Bump the minor-and-patch group with 1 update
 - update vm2.TestUtilities to version 2.1.0
 - update vm2.TestUtilities to version 2.1.0
@@ -177,13 +177,13 @@ See prereleases below.
 
 ### Fixed
 
-- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI [skip ci]
+- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI
 - update commit prefix for git-cliff to include 'tests' and adjust documentation
 - remove trailing newline from file header template
 
 ### Internal
 
-- update changelog for v2.0.1 [skip ci]
+- update changelog for v2.0.1
 
 ## v2.0.1 - 2026-06-04
 
@@ -193,8 +193,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.0 [skip ci]
-- update changelog for v2.0.0 [skip ci]
+- promote to stable v2.0.0
+- update changelog for v2.0.0
 - add default solution setting for .NET in VSCode configuration
 
 ## v2.0.0 - 2026-05-30
@@ -205,7 +205,7 @@ See prereleases below.
 
 ### Fixed
 
-- ensure .cs files are normalized with LF line endings in .gitattributes [skip ci]
+- ensure .cs files are normalized with LF line endings in .gitattributes
 - **BREAKING:** correct order of attributes for .cs file normalization in .gitattributes
 
 ### Internal
@@ -224,8 +224,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v1.2.0 [skip ci]
-- update changelog for v1.2.0 [skip ci]
+- promote to stable v1.2.0
+- update changelog for v1.2.0
 - sync with diff-shared.sh
 - update vm2.TestUtilities to version 1.5.1
 - update vm2.TestUtilities to version 1.5.1 and clean up unused dependencies
@@ -245,12 +245,12 @@ See prereleases below.
 
 ### Added
 
-- add telemetry opt-out and first-time experience skip for .NET CLI [skip ci]
+- add telemetry opt-out and first-time experience skip for .NET CLI
 - add NSubstitute package references to test projects
 
 ### Internal
 
-- sync with diff-shared [skip ci]
+- sync with diff-shared
 - Bump the minor-and-patch group with 15 updates
 - update dependencies
 - add Copilot instructions and project guidance documentation
@@ -301,7 +301,7 @@ DevOps changes only.
 
 ### Internal
 
-- add shared conventions document for vm2 packages for claude [skip ci]
+- add shared conventions document for vm2 packages for claude
 - diff-shared
 
 ## v1.1.0 - 2026-04-14
