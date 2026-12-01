@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.4-preview.1 - 2026-12-01
+
+### Internal
+
+- diff=share and update lock-files
+
 ## v2.1.3 - 2026-12-01
 
 See prereleases below.
